@@ -1,5 +1,7 @@
 Welcome to the CS2340-56 wiki!
 
+Main GitHub Page: https://github.com/EpicPi/CS2340-56
+
 
 | Member Name         | Email                 |
 | ------------------- |:---------------------:|
